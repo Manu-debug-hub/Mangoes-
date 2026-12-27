@@ -1,0 +1,34 @@
+<style>
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    padding: 1rem;
+    font-family: Arial, sans-serif;
+  }
+
+  header {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+  }
+
+  /* Larger screens, including TVs */
+  @media (min-width: 1200px) {
+    body {
+      font-size: 1.25rem;
+    }
+
+    header {
+      max-width: 1600px;
+    }
+  }
+</style>
